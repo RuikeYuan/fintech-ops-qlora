@@ -1,0 +1,69 @@
+{
+  "model_id": "unsloth/mistral-7b-instruct-v0.3-bnb-4bit",
+  "adapter_dir": "E:\\projects\\job-hunter\\fintech-ops-qlora\\artifacts\\lora-adapter",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "base": {
+    "eval_count": 27,
+    "json_parse_rate_pct": 88.9,
+    "schema_valid_rate_pct": 0.0,
+    "incident_type_acc_pct": 0.0,
+    "action_acc_pct": 0.0,
+    "severity_acc_pct": 0.0,
+    "field_exact_match_pct": 0.0,
+    "latency_p50_ms": 6444.5,
+    "latency_p95_ms": 6997.4,
+    "peak_vram_gb": 4.01,
+    "samples_preview": [
+      {
+        "incident": "All mollie callbacks for LeidenBioLab are failing 401 Invalid Signature since secret deployment (event=16258).",
+        "raw_output": "{\n  \"provider\": \"Mollie\",\n  \"incident_type\": \"Authentication Failure\",\n  \"severity\": \"High\",\n  \"recommended_action\": \"Check and re-deploy the secret\",\n  \"requires_idempotency_key\": false,\n  \"retry_allowed\": true,\n  \"max_retries\": 3,\n  \"escalation_team\": [\"senior_developer\", \"operations_manager\"],\n  \"summary\": \"Mollie c",
+        "schema_valid": false,
+        "error": "Schema validation error: 5 validation errors for TriageDecision\nprovider\n  Input should be 'stripe', 'mollie', 'paypal', 'chargebee', 'wise', 'revolut', 'ponto', 'payt' or 'unknown' [type=literal_error, input_value='Mollie', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nincident_type\n  Input should be 'webhook_timeout', 'duplicate_charge', 'payment_failed_3ds', 'sepa_settlement_delay', 'rate_limit_429', 'signature_mismatch', 'subscription_sync_drift', 'chargeback_dispute' or 'refund_failed' [type=literal_error, input_value='Authentication Failure', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nseverity\n  Input should be 'P1', 'P2' or 'P3' [type=literal_error, input_value='High', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nrecommended_action\n  Input should be 'retry_with_backoff', 'trigger_idempotent_refund', 'resync_subscription_state', 'rotate_webhook_secret', 'escalate_to_payments_ops', 'notify_customer_3ds' or 'open_dispute_evidence' [type=literal_error, input_value='Check and re-deploy the secret', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nescalation_team\n  Input should be 'none', 'payments_backend', 'billing_ops', 'fraud_risk' or 'customer_support' [type=literal_error, input_value=['senior_developer', 'operations_manager'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+      },
+      {
+        "incident": "Dispute alert: chargebee flagged a formal chargeback on SchipholCargo order 49576 (1851.38 USD, reason=unrecognized_charge).",
+        "raw_output": "{\n  \"provider\": \"Chargebee\",\n  \"incident_type\": \"dispute\",\n  \"severity\": \"high\",\n  \"recommended_action\": \"Review the dispute reason and respond accordingly\",\n  \"requires_idempotency_key\": true,\n  \"retry_allowed\": true,\n  \"max_retries\": 3,\n  \"escalation_team\": [\"dispute_team\", \"payment_operations\"],\n  \"summary\": \"Formal",
+        "schema_valid": false,
+        "error": "Schema validation error: 5 validation errors for TriageDecision\nprovider\n  Input should be 'stripe', 'mollie', 'paypal', 'chargebee', 'wise', 'revolut', 'ponto', 'payt' or 'unknown' [type=literal_error, input_value='Chargebee', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nincident_type\n  Input should be 'webhook_timeout', 'duplicate_charge', 'payment_failed_3ds', 'sepa_settlement_delay', 'rate_limit_429', 'signature_mismatch', 'subscription_sync_drift', 'chargeback_dispute' or 'refund_failed' [type=literal_error, input_value='dispute', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nseverity\n  Input should be 'P1', 'P2' or 'P3' [type=literal_error, input_value='high', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nrecommended_action\n  Input should be 'retry_with_backoff', 'trigger_idempotent_refund', 'resync_subscription_state', 'rotate_webhook_secret', 'escalate_to_payments_ops', 'notify_customer_3ds' or 'open_dispute_evidence' [type=literal_error, input_value='Review the dispute reaso...and respond accordingly', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nescalation_team\n  Input should be 'none', 'payments_backend', 'billing_ops', 'fraud_risk' or 'customer_support' [type=literal_error, input_value=['dispute_team', 'payment_operations'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+      },
+      {
+        "incident": "Fraud/Risk action needed: ponto chargeback dp_50760 (2263.07 GBP) opened against DelftEnergy, response deadline approaching.",
+        "raw_output": "{\n  \"provider\": \"ponto\",\n  \"incident_type\": \"Fraud/Risk\",\n  \"severity\": \"High\",\n  \"recommended_action\": \"Investigate and respond to chargeback\",\n  \"requires_idempotency_key\": true,\n  \"retry_allowed\": false,\n  \"max_retries\": null,\n  \"escalation_team\": [\"risk_management\"],\n  \"summary\": \"Chargeback dp_50760 (2263.07 GBP) ",
+        "schema_valid": false,
+        "error": "Schema validation error: 5 validation errors for TriageDecision\nincident_type\n  Input should be 'webhook_timeout', 'duplicate_charge', 'payment_failed_3ds', 'sepa_settlement_delay', 'rate_limit_429', 'signature_mismatch', 'subscription_sync_drift', 'chargeback_dispute' or 'refund_failed' [type=literal_error, input_value='Fraud/Risk', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nseverity\n  Input should be 'P1', 'P2' or 'P3' [type=literal_error, input_value='High', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nrecommended_action\n  Input should be 'retry_with_backoff', 'trigger_idempotent_refund', 'resync_subscription_state', 'rotate_webhook_secret', 'escalate_to_payments_ops', 'notify_customer_3ds' or 'open_dispute_evidence' [type=literal_error, input_value='Investigate and respond to chargeback', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error\nmax_retries\n  Input should be a valid integer [type=int_type, input_value=None, input_type=NoneType]\n    For further information visit https://errors.pydantic.dev/2.14/v/int_type\nescalation_team\n  Input should be 'none', 'payments_backend', 'billing_ops', 'fraud_risk' or 'customer_support' [type=literal_error, input_value=['risk_management'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+      }
+    ]
+  },
+  "finetuned_qlora": {
+    "eval_count": 27,
+    "json_parse_rate_pct": 96.3,
+    "schema_valid_rate_pct": 96.3,
+    "incident_type_acc_pct": 96.3,
+    "action_acc_pct": 96.3,
+    "severity_acc_pct": 96.3,
+    "field_exact_match_pct": 96.3,
+    "latency_p50_ms": 7248.0,
+    "latency_p95_ms": 7548.2,
+    "peak_vram_gb": 4.17,
+    "samples_preview": [
+      {
+        "incident": "All mollie callbacks for LeidenBioLab are failing 401 Invalid Signature since secret deployment (event=16258).",
+        "raw_output": "{\"provider\":\"mollie\",\"incident_type\":\"signature_mismatch\",\"severity\":\"P1\",\"recommended_action\":\"rotate_webhook_secret\",\"requires_idempotency_key\":false,\"retry_allowed\":false,\"max_retries\":0,\"escalation_team\":\"payments_backend\",\"summary\":\"Reject unverified payload, rotate the mollie webhook signing secret, and alert bac",
+        "schema_valid": true,
+        "error": ""
+      },
+      {
+        "incident": "Dispute alert: chargebee flagged a formal chargeback on SchipholCargo order 49576 (1851.38 USD, reason=unrecognized_charge).",
+        "raw_output": "{\"provider\":\"chargebee\",\"incident_type\":\"chargeback_dispute\",\"severity\":\"P1\",\"recommended_action\":\"open_dispute_evidence\",\"requires_idempotency_key\":false,\"retry_allowed\":false,\"max_retries\":0,\"escalation_team\":\"fraud_risk\",\"summary\":\"Compile chargeback dispute evidence for chargebee and escalate to fraud & risk team.\"",
+        "schema_valid": true,
+        "error": ""
+      },
+      {
+        "incident": "Fraud/Risk action needed: ponto chargeback dp_50760 (2263.07 GBP) opened against DelftEnergy, response deadline approaching.",
+        "raw_output": "{\"provider\":\"ponto\",\"incident_type\":\"chargeback_dispute\",\"severity\":\"P1\",\"recommended_action\":\"open_dispute_evidence\",\"requires_idempotency_key\":false,\"retry_allowed\":false,\"max_retries\":0,\"escalation_team\":\"fraud_risk\",\"summary\":\"Compile chargeback dispute evidence for ponto and escalate to fraud & risk team.\"}",
+        "schema_valid": true,
+        "error": ""
+      }
+    ]
+  }
+}

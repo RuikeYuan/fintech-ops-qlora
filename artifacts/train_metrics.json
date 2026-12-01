@@ -1,0 +1,17 @@
+{
+  "model_id": "unsloth/mistral-7b-instruct-v0.3-bnb-4bit",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "train_samples": 243,
+  "eval_samples": 54,
+  "epochs": 2.0,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "trainable_params": 41943040,
+  "total_params": 7289966592,
+  "trainable_pct": 0.575,
+  "train_loss": 0.1086,
+  "eval_loss": 0.0001,
+  "peak_vram_gb": 5.5,
+  "elapsed_seconds": 537.4,
+  "adapter_path": "E:\\projects\\job-hunter\\fintech-ops-qlora\\artifacts\\lora-adapter"
+}

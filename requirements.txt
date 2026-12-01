@@ -1,0 +1,14 @@
+# Install PyTorch CUDA separately via --index-url https://download.pytorch.org/whl/cu124
+transformers>=4.46.0,<5.0.0
+peft>=0.13.2
+bitsandbytes>=0.44.1
+accelerate>=1.1.0
+datasets>=3.1.0
+sentencepiece>=0.2.0
+protobuf>=5.28.0
+huggingface-hub>=0.26.0
+pydantic>=2.10.0
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+httpx>=0.28.0
+pytest>=8.3.4

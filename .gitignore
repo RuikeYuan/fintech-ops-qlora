@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+artifacts/lora-adapter/
+artifacts/checkpoints/
+*.log
+.pytest_cache/
